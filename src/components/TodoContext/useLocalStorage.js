@@ -7,6 +7,7 @@ function useLocalStorage(itemName, initializeValueDefault){
   
 
   React.useEffect(() => {
+    console.log("renderizando el useLocalStorage");
     setTimeout(() => {
       const itemTemp = ()=>{
         const localStorageItem = localStorage.getItem(itemName);
@@ -29,7 +30,7 @@ function useLocalStorage(itemName, initializeValueDefault){
         setError(true);
         setLoading(false);
       }
-    }, 5000);    
+    }, 2000);    
     
   });
 

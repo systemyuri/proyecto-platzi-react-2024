@@ -6,7 +6,7 @@ import { TodoProvider } from '../TodoContext/TodoContext';
 
 function App() {
 
-  console.log("renderizando App");
+  console.log("Renderizando App Todo");
  
   return (
     <>
